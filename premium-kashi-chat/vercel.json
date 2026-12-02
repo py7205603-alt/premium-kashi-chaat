@@ -2,6 +2,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "/menu",
+      "permanent": false
+    },
+    {
       "source": "/menu.html",
       "destination": "/menu",
       "permanent": true

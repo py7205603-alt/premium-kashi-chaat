@@ -1,5 +1,12 @@
 
 {
+  "redirects": [
+    {
+      "source": "/menu.html",
+      "destination": "/menu",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/menu",
